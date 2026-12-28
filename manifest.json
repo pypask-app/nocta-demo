@@ -1,0 +1,22 @@
+{
+  "name": "Nocta",
+  "short_name": "Nocta",
+  "lang": "es",
+  "start_url": "/nocta-demo/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#100E14",
+  "background_color": "#100E14",
+  "icons": [
+    {
+      "src": "/nocta-demo/logo192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/nocta-demo/logo512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
